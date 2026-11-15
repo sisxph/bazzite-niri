@@ -10,7 +10,7 @@
 # https://mirrors.rpmfusion.org/mirrorlist?path=free/fedora/updates/43/x86_64/repoview/index.html&protocol=https&redirect=1
 
 
-dnf5 -y copr enable avengemedia/dms && \
+dnf5 -y copr enable duxlabs/dms && \
     dnf5 -y --setopt=install_weak_deps=False install \
         niri && \
     dnf5 -y install \
@@ -30,7 +30,7 @@ dnf5 -y copr enable avengemedia/dms && \
         khal && \
     dnf5 -y remove \
         firefox && \
-    dnf5 -y copr disable avengemedia/dms
+    dnf5 -y copr disable duxlabs/dms
     # systemctl --user add-wants niri.service dms
 
 
